@@ -78,3 +78,7 @@ Please cite the dataset and respect CIMMYT's terms of use if you use these data.
 ## Citation
 
 If you use this code, please cite the paper above.
+
+## Licence
+
+The code is released under the [MIT Licence](LICENSE). The licence covers the code only. The Chiapas data remain subject to CIMMYT's terms of use.
