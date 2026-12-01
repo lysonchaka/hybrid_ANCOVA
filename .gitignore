@@ -1,0 +1,17 @@
+# R session files
+.Rhistory
+.RData
+.Rproj.user/
+
+# Outputs created when the scripts are run
+output_analysis/
+output_simulation/
+figures/
+
+# Office lock files
+~$*
+
+# Third-party data: not redistributable (CIMMYT terms of use, clause 2.4).
+# Download it from https://hdl.handle.net/11529/10548624 (see README).
+*.xlsx
+*.xls
